@@ -1,0 +1,6 @@
+{
+  "name": "Ivoir'GPS",
+  "description": "Application de géolocalisation de haute précision et d'analyse environnementale en temps réel, conçue par Jean Cyrille Ahoret.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
